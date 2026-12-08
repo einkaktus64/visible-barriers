@@ -1,0 +1,11 @@
+{
+  "visible_barriers.title": "Visible Barriers",
+  "visible_barriers.settings.visibility": "All Visibility",
+  "visible_barriers.settings.visibility.desc": "Makes barrier blocks and other map blocks visible",
+  "visible_barriers.settings.hideParticles": "Hide Particles",
+  "visible_barriers.settings.hideParticles.desc": "Hides particles when enabled",
+
+  "key.horizon_visible_barriers.visibility": "Toggle All Visibility",
+
+  "chat.horizon_visible_barriers.visibility": "Visibility: %s"
+}
